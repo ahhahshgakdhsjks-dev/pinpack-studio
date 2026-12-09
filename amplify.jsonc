@@ -1,0 +1,10 @@
+{
+  // Placeholder. Real values are written by `aws amplifygen3 create`.
+  // Do not hand-edit production backend config — let the Amplify skill
+  // (aws-amplify, from github.com/aws/agent-toolkit-for-aws) generate it.
+  "$schema": "https://json.schemastore.org/amplify.jsonc",
+  "app": {
+    "name": "pinpack-studio",
+    "plan": "basic"
+  }
+}
